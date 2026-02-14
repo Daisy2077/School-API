@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "code": "ICS4U",
+    "name": "Computer Science",
+    "teacherId": 2,
+    "semester": "1",
+    "room": "Lab 3",
+    "schedule": "Day 2 AM"
+  },
+  {
+    "id": 2,
+    "code": "MHF4U",
+    "name": "Advanced Functions",
+    "teacherId": 1,
+    "semester": "2",
+    "room": "203",
+    "schedule": "Day 2 PM"
+  },
+  {
+    "id": 3,
+    "code": "SPH4U",
+    "name": "Physics",
+    "teacherId": 3,
+    "semester": "1",
+    "room": "115",
+    "schedule": "Day 1 PM"
+  },
+  {
+    "id": 4,
+    "code": "BBB4M",
+    "name": "International Business",
+    "teacherId": 4,
+    "semester": "Full Year",
+    "room": "307",
+    "schedule": "Day 1 AM"
+  },
+  {
+    "id": 5,
+    "code": "ENG4U",
+    "name": "English",
+    "teacherId": 5,
+    "semester": "2",
+    "room": "401",
+    "schedule": "Day 2 AM"
+  },
+  {
+    "id": 6,
+    "code": "HZT4U",
+    "name": "Philosophy",
+    "teacherId": 6,
+    "semester": "1",
+    "room": "210",
+    "schedule": "Day 1 PM"
+  }
+]

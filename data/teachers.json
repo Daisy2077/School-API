@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "firstName": "Emily",
+    "lastName": "Chan",
+    "email": "echan@bvg.ca",
+    "department": "Mathematics",
+    "room": "203"
+  },
+  {
+    "id": 2,
+    "firstName": "Adam",
+    "lastName": "Klein",
+    "email": "aklein@bvg.ca",
+    "department": "Computer Science",
+    "room": "Lab 2"
+  },
+  {
+    "id": 3,
+    "firstName": "Sarah",
+    "lastName": "Morrison",
+    "email": "smorrison@bvg.ca",
+    "department": "Science",
+    "room": "115"
+  },
+  {
+    "id": 4,
+    "firstName": "David",
+    "lastName": "Wong",
+    "email": "dwong@bvg.ca",
+    "department": "Business",
+    "room": "307"
+  },
+  {
+    "id": 5,
+    "firstName": "Laura",
+    "lastName": "Patel",
+    "email": "lpatel@bvg.ca",
+    "department": "English",
+    "room": "401"
+  },
+  {
+    "id": 6,
+    "firstName": "Janelle",
+    "lastName": "Roberts",
+    "email": "jroberts@bvg.ca",
+    "department": "Social Science",
+    "room": "210"
+  },
+  {
+    "id": 7,
+    "firstName": "Test",
+    "lastName": "Teacher",
+    "email": "test@bvg.ca",
+    "department": "Math",
+    "room": "102"
+  },
+  {
+    "id": 8,
+    "firstName": "Test",
+    "lastName": "Teacher",
+    "email": "test@bvg.ca",
+    "department": "Math",
+    "room": "102"
+  }
+]

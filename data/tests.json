@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "studentId": 1,
+    "courseId": 1,
+    "testName": "Unit 1 Test",
+    "date": "2025-02-01",
+    "mark": 87,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 2,
+    "studentId": 2,
+    "courseId": 1,
+    "testName": "Unit 1 Test",
+    "date": "2025-02-01",
+    "mark": 91,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 3,
+    "studentId": 3,
+    "courseId": 2,
+    "testName": "Functions Quiz",
+    "date": "2025-01-20",
+    "mark": 76,
+    "outOf": 80,
+    "weight": 5
+  },
+  {
+    "id": 4,
+    "studentId": 4,
+    "courseId": 3,
+    "testName": "Kinematics Test",
+    "date": "2025-02-10",
+    "mark": 88,
+    "outOf": 100,
+    "weight": 12
+  },
+  {
+    "id": 5,
+    "studentId": 5,
+    "courseId": 5,
+    "testName": "Essay 1",
+    "date": "2025-02-05",
+    "mark": 45,
+    "outOf": 50,
+    "weight": 8
+  },
+  {
+    "id": 6,
+    "studentId": 6,
+    "courseId": 3,
+    "testName": "Dynamics Quiz",
+    "date": "2025-02-12",
+    "mark": 38,
+    "outOf": 40,
+    "weight": 4
+  },
+  {
+    "id": 7,
+    "studentId": 7,
+    "courseId": 6,
+    "testName": "Ethics Assignment",
+    "date": "2025-01-28",
+    "mark": 92,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 8,
+    "studentId": 8,
+    "courseId": 4,
+    "testName": "Chapter 1 Test",
+    "date": "2025-02-14",
+    "mark": 81,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 9,
+    "studentId": 9,
+    "courseId": 2,
+    "testName": "Trig Review",
+    "date": "2025-02-03",
+    "mark": 70,
+    "outOf": 75,
+    "weight": 6
+  },
+  {
+    "id": 10,
+    "studentId": 10,
+    "courseId": 5,
+    "testName": "Essay 1",
+    "date": "2025-02-05",
+    "mark": 40,
+    "outOf": 50,
+    "weight": 8
+  },
+  {
+    "id": 11,
+    "studentId": 11,
+    "courseId": 1,
+    "testName": "Unit 1 Test",
+    "date": "2025-02-01",
+    "mark": 95,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 12,
+    "studentId": 12,
+    "courseId": 6,
+    "testName": "Philosophy Quiz",
+    "date": "2025-02-09",
+    "mark": 78,
+    "outOf": 90,
+    "weight": 7
+  },
+  {
+    "id": 13,
+    "studentId": 13,
+    "courseId": 3,
+    "testName": "Energy Test",
+    "date": "2025-02-15",
+    "mark": 65,
+    "outOf": 80,
+    "weight": 10
+  },
+  {
+    "id": 14,
+    "studentId": 14,
+    "courseId": 2,
+    "testName": "Functions Quiz",
+    "date": "2025-01-20",
+    "mark": 80,
+    "outOf": 80,
+    "weight": 5
+  },
+  {
+    "id": 15,
+    "studentId": 15,
+    "courseId": 4,
+    "testName": "Unit 1 Test",
+    "date": "2025-02-14",
+    "mark": 77,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 16,
+    "studentId": 1,
+    "courseId": 2,
+    "testName": "Functions Test",
+    "date": "2025-02-18",
+    "mark": 89,
+    "outOf": 100,
+    "weight": 15
+  },
+  {
+    "id": 17,
+    "studentId": 2,
+    "courseId": 2,
+    "testName": "Functions Test",
+    "date": "2025-02-18",
+    "mark": 94,
+    "outOf": 100,
+    "weight": 15
+  },
+  {
+    "id": 18,
+    "studentId": 3,
+    "courseId": 1,
+    "testName": "Unit 1 Test",
+    "date": "2025-02-01",
+    "mark": 78,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 19,
+    "studentId": 4,
+    "courseId": 5,
+    "testName": "Essay 1",
+    "date": "2025-02-05",
+    "mark": 46,
+    "outOf": 50,
+    "weight": 8
+  },
+  {
+    "id": 20,
+    "studentId": 5,
+    "courseId": 6,
+    "testName": "Philosophy Quiz",
+    "date": "2025-02-09",
+    "mark": 82,
+    "outOf": 90,
+    "weight": 7
+  },
+  {
+    "id": 21,
+    "studentId": 6,
+    "courseId": 2,
+    "testName": "Functions Quiz",
+    "date": "2025-01-20",
+    "mark": 60,
+    "outOf": 80,
+    "weight": 5
+  },
+  {
+    "id": 22,
+    "studentId": 7,
+    "courseId": 5,
+    "testName": "Essay 1",
+    "date": "2025-02-05",
+    "mark": 48,
+    "outOf": 50,
+    "weight": 8
+  },
+  {
+    "id": 23,
+    "studentId": 8,
+    "courseId": 3,
+    "testName": "Kinematics Test",
+    "date": "2025-02-10",
+    "mark": 83,
+    "outOf": 100,
+    "weight": 12
+  },
+  {
+    "id": 24,
+    "studentId": 9,
+    "courseId": 4,
+    "testName": "Unit 1 Test",
+    "date": "2025-02-14",
+    "mark": 75,
+    "outOf": 100,
+    "weight": 10
+  },
+  {
+    "id": 26,
+    "studentId": 1,
+    "courseId": 1,
+    "testName": "Final Exam",
+    "date": "2025-06-15",
+    "mark": 92,
+    "outOf": 100,
+    "weight": 20
+  }
+]

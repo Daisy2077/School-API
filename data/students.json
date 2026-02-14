@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "firstName": "Daisy",
+    "lastName": "Mou",
+    "grade": 12,
+    "studentNumber": "240001",
+    "homeroom": "12A"
+  },
+  {
+    "id": 2,
+    "firstName": "Caroline",
+    "lastName": "Zhou",
+    "grade": 12,
+    "studentNumber": "240002",
+    "homeroom": "12A"
+  },
+  {
+    "id": 3,
+    "firstName": "Jiajia",
+    "lastName": "Wu",
+    "grade": 11,
+    "studentNumber": "230003",
+    "homeroom": "11C"
+  },
+  {
+    "id": 4,
+    "firstName": "Naomi",
+    "lastName": "Park",
+    "grade": 11,
+    "studentNumber": "230004",
+    "homeroom": "11B"
+  },
+  {
+    "id": 5,
+    "firstName": "Clara",
+    "lastName": "Kim",
+    "grade": 10,
+    "studentNumber": "220005",
+    "homeroom": "10A"
+  },
+  {
+    "id": 6,
+    "firstName": "Ethan",
+    "lastName": "James",
+    "grade": 9,
+    "studentNumber": "210006",
+    "homeroom": "9A"
+  },
+  {
+    "id": 7,
+    "firstName": "Sophie",
+    "lastName": "Lin",
+    "grade": 10,
+    "studentNumber": "220007",
+    "homeroom": "10B"
+  },
+  {
+    "id": 8,
+    "firstName": "Lucas",
+    "lastName": "Chen",
+    "grade": 12,
+    "studentNumber": "240008",
+    "homeroom": "12B"
+  },
+  {
+    "id": 9,
+    "firstName": "Ava",
+    "lastName": "Singh",
+    "grade": 11,
+    "studentNumber": "230009",
+    "homeroom": "11A"
+  },
+  {
+    "id": 10,
+    "firstName": "Noah",
+    "lastName": "Khan",
+    "grade": 10,
+    "studentNumber": "220010",
+    "homeroom": "10C"
+  },
+  {
+    "id": 11,
+    "firstName": "Maya",
+    "lastName": "Bennett",
+    "grade": 12,
+    "studentNumber": "240011",
+    "homeroom": "12C"
+  },
+  {
+    "id": 12,
+    "firstName": "Ryan",
+    "lastName": "Gupta",
+    "grade": 11,
+    "studentNumber": "230012",
+    "homeroom": "11D"
+  },
+  {
+    "id": 13,
+    "firstName": "Emma",
+    "lastName": "Davis",
+    "grade": 9,
+    "studentNumber": "210013",
+    "homeroom": "9B"
+  },
+  {
+    "id": 14,
+    "firstName": "Hannah",
+    "lastName": "Lee",
+    "grade": 12,
+    "studentNumber": "240014",
+    "homeroom": "12B"
+  },
+  {
+    "id": 15,
+    "firstName": "Kevin",
+    "lastName": "Foster",
+    "grade": 10,
+    "studentNumber": "220015",
+    "homeroom": "10A"
+  },
+  {
+    "id": 16,
+    "firstName": "New",
+    "lastName": "Student",
+    "grade": 12,
+    "studentNumber": "250100",
+    "homeroom": "12B"
+  }
+]
